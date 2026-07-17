@@ -1,0 +1,7 @@
+[
+  { "id": 1, "nombre": "Ratón Gamer", "precio": 25, "categoria": "Periféricos" },
+  { "id": 2, "nombre": "Teclado Mecánico", "precio": 60, "categoria": "Periféricos" },
+  { "id": 3, "nombre": "Auriculares Pro", "precio": 45, "categoria": "Audio" },
+  { "id": 4, "nombre": "Mouse Pad XL", "precio": 15, "categoria": "Accesorios" },
+  { "id": 5, "nombre": "Webcam HD", "precio": 35, "categoria": "Video" }
+]

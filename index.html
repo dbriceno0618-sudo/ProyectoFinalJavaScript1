@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mi Tiendita Tech</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body>
+  <header class="header">
+    <h1>Mi Tiendita Tech</h1>
+    <p>Simulador de tienda con carrito inteligente</p>
+  </header>
+
+  <main class="layout">
+    <section class="catalogo-panel">
+      <div class="panel-title">
+        <h2>Catálogo</h2>
+        <p>Selecciona los productos que quieras agregar.</p>
+      </div>
+      <div id="catalogo" class="catalogo"></div>
+    </section>
+
+    <aside class="carrito-panel">
+      <div class="panel-title">
+        <h2>Tu carrito</h2>
+        <p>Revisa tu selección antes de finalizar.</p>
+      </div>
+
+      <ul id="lista-carrito" class="carrito-lista"></ul>
+
+      <div class="resumen">
+        <span>Productos:</span>
+        <strong id="contador-productos">0</strong>
+      </div>
+
+      <div class="resumen">
+        <span>Total:</span>
+        <strong>$<span id="total-precio">0.00</span></strong>
+      </div>
+
+      <div class="acciones">
+        <button id="btn-vaciar" class="btn-secundario">Vaciar carrito</button>
+        <button id="btn-pagar" class="btn-primario">Finalizar compra</button>
+      </div>
+    </aside>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
